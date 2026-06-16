@@ -1,0 +1,20 @@
+services:
+
+  # CVE-2020-25659: pyca/cryptography 3.1.1
+  # Leak: excepcion Python vs return normal (~7.5µs, detectable con 100+ muestras)
+  servidor-cve-cryptography:
+    build: ./cryptography_viejo
+    ports:
+      - "8445:8445"
+    environment:
+      - SERVER_PORT=8445
+      - RSA_BITS=1024
+    container_name: marvin-cve-2020-25659
+
+  # CVE-2023-0361: GnuTLS 3.7.8 real
+  # Leak: normalizacion bignum en unblinding (~60ns, necesita muchas muestras + scapy)
+  servidor-gnutls-vulnerable:
+    build: ./gnutls
+    ports:
+      - "4433:4433"
+    container_name: marvin-cve-2023-0361

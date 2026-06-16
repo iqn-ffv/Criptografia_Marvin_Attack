@@ -1,0 +1,17 @@
+RESULTADO DEL ATAQUE
+
+pms_recuperado     = 0303b1fe36170968194f3e5f15d4e6884b64a56ded92834c747fef4e3817888d24e5198cf826663b729a6fa4874fa831
+ciphertext_c0      = 0x2fa7c8602214f2112c5ca8c036c16ce89910bbb4016bac3579fde5f447f701f0b4fc42fb1e396d99f1e830832ac1decdb542997b84ffe95cde6d4e6881820abf2f63f8683daf49e01c41b5614809ba22d23257c71e2793f84d9cad029a195ac3944dc52b6a1f302fee3ee1d76b23f432a077aabaf30563b086082c2b6ea59d27
+client_random      = 53ac3c156e9f875a3c1206a0de8a9fe1791dbd335384d8bb5f92e0102d84c854
+server_random      = d97a2623df3e8b60cfb1d50fa03f67e34a3b9392d30645acd19af4bd2fcc141c
+
+tiempo_total_s     = 245.2
+consultas_oracle   = 7710
+handshakes_medidos = 308400
+iteraciones_bb     = 991
+n_muestras         = 20
+
+ARCHIVOS DESCIFRADOS
+  secreto.txt: Mensaje super secreto que nadie debe ver
+un queso quesosamente quesoso
+

@@ -1,0 +1,6 @@
+pycryptodome>=3.20.0
+scipy>=1.11.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+scapy>=2.5.0
+cryptography>=48.0.0

@@ -1,0 +1,12 @@
+ANALISIS DE PROBES PRE-GENERADOS (doble-ciego)
+archivo:  probes.json
+total:    280 probes medidos
+clases:   referencia, 16_ceros, 8_ceros, 4_ceros, 2_ceros, pkcs1_1cero, 0_ceros
+
+referencia          : mediana=+0.7µs  IC=[-0.9,1.7]µs  p=2.68e-01  pos=24/40  detectado=no
+16_ceros            : mediana=+2.6µs  IC=[-0.4,5.3]µs  p=2.68e-01  pos=24/40  detectado=no
+8_ceros             : mediana=+2.1µs  IC=[0.6,4.6]µs  p=3.85e-02  pos=27/40  detectado=no
+4_ceros             : mediana=+1.2µs  IC=[-3.1,5.2]µs  p=6.36e-01  pos=22/40  detectado=no
+2_ceros             : mediana=+1.9µs  IC=[-0.1,6.9]µs  p=8.07e-02  pos=26/40  detectado=no
+pkcs1_1cero         : mediana=+2.6µs  IC=[-0.9,5.2]µs  p=1.54e-01  pos=25/40  detectado=no
+0_ceros             : mediana=+1.2µs  IC=[-1.5,3.8]µs  p=4.30e-01  pos=23/40  detectado=no

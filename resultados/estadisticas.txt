@@ -1,0 +1,13 @@
+DETECCION DEL TIMING LEAK
+Tipo A (PKCS#1 valido) vs Tipo B (invalido, sin PRF)
+
+pares medidos:     20
+positivos (A>B):   20/20
+
+sign test p-value: 1.907349e-06
+Wilcoxon p-value:  1.907349e-06
+umbral (paper):    1e-05
+leak detectado:    True
+
+mediana(A-B):      5132.534 µs
+IC 95% bootstrap:  [5096.816, 5213.930] µs
